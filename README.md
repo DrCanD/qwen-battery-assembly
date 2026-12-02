@@ -1,4 +1,4 @@
-# Battery state estimation with Qwen3 in x86-64 assembly
+# Estimating Battery State with Qwen3-0.6B in x86-64 Assembly
 
 This repository accompanies *A Small Language Model in x86-64 Assembly for Battery State Estimation* by İsmail Can Dikmen and Aybars Yunusoğlu. It contains the battery-specific NASM code, the two comparison runtimes, the direct regression and the recorded predictions and power samples used in the study.
 
