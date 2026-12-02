@@ -1,0 +1,14 @@
+{
+  "KIT": {
+    "records": 173,
+    "cells": 24,
+    "sha": "55dde8fb46bee6b68c36f1ae5d41cd03def89e6a762e1403f304908e8ed8d521",
+    "training_records": "23993a183bc0f03f385cd1efb68f74ef7421029df16c20ae07e47233b5aeeeac"
+  },
+  "XJTU": {
+    "records": 392,
+    "cells": 49,
+    "sha": "5fc6d402ae761d74112fac33dfbc709cf5ea1554041ff4a4cf8fd1d2eddf6f2d",
+    "training_records": "b28688aecdba1310951337847523cd4ba5a53e78d0ed9a116f8dee9e3b3afda3"
+  }
+}

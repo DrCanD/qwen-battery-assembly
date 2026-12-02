@@ -1,0 +1,51 @@
+{
+  "archive_sha": "6e90d954d3564d0838dd0cd41f328d5d1fba98978fb3c1c6b4eb8fdef4ee6db7",
+  "archive_bytes": 661432320,
+  "gguf": "302d667e892b66fba517ae32c83ba7fae584dc7b0decf193883ef3aeda0205a0",
+  "head": {
+    "KIT": "150f7b628876f24ba1fc68c4710f075499428e3b2181fa8257e83a316e54048d",
+    "XJTU": "5fffea0cd2003b4b3372d23b2ddbd9fd5fe93eaa2adde7bc8c913f9bbb3b7651"
+  },
+  "binary": "b20c714e29268d7dac6ebcf1b6fafe8139b3fa1c6f28b54a02df858c9510961c",
+  "source_revision": "074f1f3f730c1d17f34645d62c1859c74bedbdd8",
+  "gguf_bytes": 633514560,
+  "mode": "pool",
+  "datasets": {
+    "XJTU": {
+      "records": 1473,
+      "cells": 6,
+      "panel_indices": [
+        207,
+        496,
+        876,
+        1236,
+        1306,
+        1393
+      ]
+    },
+    "KIT": {
+      "records": 168,
+      "cells": 12,
+      "panel_indices": [
+        5,
+        21,
+        32,
+        39,
+        54,
+        65,
+        79,
+        100,
+        115,
+        124,
+        141,
+        160
+      ]
+    }
+  },
+  "payload_sha256": {
+    "KIT.csv": "dcf48654faf5f7d7e88d4c64a1980a8e2894be3f83d921a2559a72975d2c01a9",
+    "KIT.f32": "ea19f195a4880151568b367b8042a7870f857c413991367532f0e66e19ed8427",
+    "XJTU.csv": "36d0f257e73bb0dcf99e29ada794e2643a31f0c9c08e382c37ad25950ef48c70",
+    "XJTU.f32": "ec1ea6052a6d1aa908e9b2fea6ce7396c5cb90e2390068ae62328aa48c978cb5"
+  }
+}

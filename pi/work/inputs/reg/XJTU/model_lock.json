@@ -1,0 +1,62 @@
+{
+  "utc": "2026-11-29T23:27:28.081521+00:00",
+  "primary": "qwen_kernel",
+  "qwen_comparison": "qwen_kernel",
+  "qwen_only": "qwen",
+  "criterion": "unrounded mean over physical-cell MAE in percentage points <1.0 for each target",
+  "dev_primary": [
+    0.2544192105,
+    0.4209422227
+  ],
+  "dev_qwen": [
+    0.2544192105,
+    0.4209422227
+  ],
+  "dev_qwen_only": [
+    0.264301694,
+    0.4397384701
+  ],
+  "n_development_cells": 49,
+  "manifests": {
+    "soc": "8250ee9205057b51c2e1c9595c7ebb64789817868b69805473c64e0943260ec4",
+    "soh": "e6858644fdc264bb0dd5cd0f203c22e95efaae5ac915ca051e1e262c021066d8"
+  },
+  "sha": {
+    "features": "004143c0c4e63dbb304cc60c3d6058b8d01b67c55cd52cff4f89dd2b89ab20e1",
+    "models": "305923c0b40b96950de552de42948e53c6085125a004627335a0f25149a91511",
+    "qwen": "763eea3ee363426d0f3a79ba42cbb0d1f2de2c0d77366ef26e74600a01d01746",
+    "small": "db8ed5913980eb9ea0539fb0a6c5ab3db5c81c9990f326c599304b2608a53ba4",
+    "evaluator": "8014b59829e6afc53d3e01b9b3539348900449c398d37ade0117c70160572a56",
+    "replay": "b8a28bf4941516786a5f7cea9f7d215ef598ed5888ddd0433ac61a666bbe542b",
+    "pilot": "024ae63e348cfaf7a9ed3f524b465e3f88d140cc217c65568c5ec14c518bc2b3",
+    "physical_weights": "2c041a8a88520d2e1cbd01d15083ec86d34cabe9bc4ccce3754b440e6daa47d7",
+    "qwen_weights": "9c4396547ff5eff9e00281aa7dd616684c3392273b975451ebd166192245960b",
+    "cv_physical": "3ae12c295d9134425070e45caaedbaaa573ac2abe8a0546bd10c21c40db9583e",
+    "cv_qwen": "8f15285c4a2efbc937ef9fdc059bee629cad1e9b915e92996c594d5b3bfcb9d6",
+    "physical_oof": "d57e9124777be726d99676253f59af44b544cd91cfc9a4347296dd31a5e4c5e5",
+    "qwen_oof": "b9002542d38d0e51bdbaff1b09ac2c1bc0bce59ff06bf2d471358e82d17d3250",
+    "dev_telemetry": "bc16d2877746c69e208e274865985373495d71663ecef5978bfc64440d20dbf1",
+    "dev_folds": "fc284e2aded8d540b45d4255b1459c8ab88985f7fe28f538c60940435fe15726",
+    "cv_design": "46e1b78a19d499dc85b274ade764d53e31ca74424ca3bfa27507767e49dc95cf",
+    "protocol_transfer": "833eee8c9a6215c26f63ccf02e08103504c0b67984b43e4b9a74a991f6070ebb",
+    "small_weights": "5836491ac43fa4e7468a97f8283ae69bf74b601553ce5ce1c712c77461f5c9eb",
+    "cv_small": "34a0dd592ba5bd232cc7f2efb021adff21c2b03f019342e6d1b340c935fc0c11",
+    "small_oof": "9227b7c97397c24cccf736d184545a5fb6362f61420489f8a08aba8d271f08c8"
+  },
+  "all_main_models": [
+    "extra",
+    "boost",
+    "kernel",
+    "mix",
+    "qwen",
+    "qwen_extra",
+    "qwen_boost",
+    "qwen_kernel",
+    "qwen_mix",
+    "mlp",
+    "qwen_mlp"
+  ],
+  "scope": "verified full start, 300-second prefix, observed partial charge, no previous measured capacity",
+  "assisted_baseline": "last completed comparable reference; mixed physical fallback if missing",
+  "holdout_comparisons": "all listed weights fixed without heldout scores or records"
+}

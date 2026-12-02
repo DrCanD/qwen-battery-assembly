@@ -1,0 +1,25 @@
+{
+  "board": {
+    "board": "Raspberry Pi 5 Model B Rev 1.1",
+    "host": "pi5-01",
+    "machine": "aarch64",
+    "kernel": "6.6.51+rpt-rpi-2712",
+    "boot_id": "boot-session-01",
+    "os_release": "PRETTY_NAME=\"Debian GNU/Linux 12 (bookworm)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"",
+    "affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "clock": "CLOCK_MONOTONIC",
+    "time_utc": "2026-12-01T21:55:50Z"
+  },
+  "complete": true,
+  "n": 261,
+  "elapsed_s": 126.19393081599992,
+  "qwen_wire_sha256": "7885008667695e0b0f87ea47c834e6d911426c7f563e4bd9196e28bd52e8f7c7",
+  "regression_wire_sha256": "b0415fb196e2f2c72de5d8d90ef9e157748aef62d0b281599612fde5b2a40aaa",
+  "qwen_head_sha256": "150f7b628876f24ba1fc68c4710f075499428e3b2181fa8257e83a316e54048d",
+  "regression_weights_sha256": "8037679cb4474c633b3c7263c17ea597f09e1e0149b9118dbbe677388d330ac1"
+}

@@ -1,0 +1,9 @@
+{
+  "locked_at_utc": "2026-12-01 21:15:55 UTC",
+  "amends": "04_aktarim_protokolu.json",
+  "reason": "Timestamp order checked on the four development cells only, prior to model inference or test inspection. Each of the 274 C1dc observations precedes the C1ch supplied for its characterisation. Each OCVdc instead follows C1ch. Using same-cycle C1ch to predict C1dc would leak future measurements.",
+  "target": "Measured OCVdc pseudo-OCV 40 mA discharge immediately following the 1 C charge C1ch within the same characterisation, after relaxation. Apply this to both support and test. Full measured OCVdc capacity is the label. Test filenames, cell split and all capacity budgets remain as registered.",
+  "files": "Matlab time fields are absolute serial days, verified on source cell by comparing measured mAh, sample duration and source 40 mA or 740 mA. Convert difference to seconds with factor 86400. Start-of-record current: 40mA on OCV discharge, 740mA on C1 charge. Use backward differences thereafter. Use measured positive Ah net draw for tracking.",
+  "eligibility": "Chronological charge ends before discharge begins; finite t,v,q,T, time strictly increasing after removal of identical timestamps, initial discharge V >=4.05, final discharge V <=2.85, completed charge V >=4.15, cumulative discharge span >0, duration >=300 s. Isolated duplicate timestamps retain last sample as group, decreasing timestamps exclude record. Reject duplicated paired full waveforms within cell, and concatenated discharge traces with internal recharge resets above 1% of nameplate. Same eligibility for both methods; no replacements for invalid support. First and last q used only for labels or partial intervals; not supplied as a full predictive input.",
+  "source_data": "Oxford University Research Archive, downloaded source author README and raw MAT. No Oxford Qwen or regression predictions had been computed before this amendment."
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original datasets when using the experiments."
+type: software
+license: MIT
+title: "Battery state estimation with Qwen3 in x86-64 assembly"
+authors:
+  - family-names: Dikmen
+    given-names: İsmail Can
+  - family-names: Yunusoğlu
+    given-names: Aybars
+repository-code: "https://github.com/DrCanD/qwen-battery-assembly"
+keywords:
+  - battery management systems
+  - state of charge
+  - state of health
+  - assembly language
+  - edge inference

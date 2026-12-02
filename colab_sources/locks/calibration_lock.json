@@ -1,0 +1,18 @@
+{
+  "KIT": {
+    "head_sha": "a3844ae90d92de60c6662fe307ad37b23ae450a177fabe82605aa9d22ea1be80",
+    "records": 173,
+    "physical_cells": 24,
+    "training_id_sha": "23993a183bc0f03f385cd1efb68f74ef7421029df16c20ae07e47233b5aeeeac",
+    "family": "ridge",
+    "portable_prediction_max_delta_pp": 6.661338147750939e-14
+  },
+  "XJTU": {
+    "head_sha": "97c6103388fab3183da9ff42ef870f8dbfca496db97fca5b53e9401f3b282848",
+    "records": 392,
+    "physical_cells": 49,
+    "training_id_sha": "b28688aecdba1310951337847523cd4ba5a53e78d0ed9a116f8dee9e3b3afda3",
+    "family": "original_head",
+    "portable_prediction_max_delta_pp": 1.887379141862766e-13
+  }
+}

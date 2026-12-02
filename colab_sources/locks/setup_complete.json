@@ -1,0 +1,12 @@
+{
+  "commit": "677cd6c893ae884842c21d3776f44d4b0663148d",
+  "weights_sha256": "14dc92c18dfd4182be6627558f716b9e7c5ebf9bc657b0ff700304e5a6502796",
+  "weights_bytes": 643469504,
+  "hf_revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "nasm": "NASM version 2.16.01",
+  "source_sha256": "1e98a91f01f8f5adc22563dd2526dfd0f24ed203727cec694422133a41c60d3c",
+  "locks": {
+    "XJTU": "7de8f36604a4752cf197b4c2541d7d6b5d5806cfc45ddb351ec3b4ccce21fe0d",
+    "KIT": "cafb9a61aadabb419b9b4e439ad8062734b648dff48682292e30035f49388598"
+  }
+}

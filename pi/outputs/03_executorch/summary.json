@@ -1,0 +1,576 @@
+{
+  "complete": true,
+  "accuracy": {
+    "KIT": 168,
+    "XJTU": 1473
+  },
+  "latency": [
+    {
+      "dataset": "KIT",
+      "threads": 1,
+      "head": "fixed",
+      "n": 32,
+      "p50_ms": 692.7498125,
+      "p95_ms": 693.28357305,
+      "peak_engine_RSS_MiB": 2001.203125,
+      "before": {
+        "temp_mC": "56750",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      },
+      "after": {
+        "temp_mC": "57300",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      }
+    },
+    {
+      "dataset": "KIT",
+      "threads": 1,
+      "head": "calibrated",
+      "n": 32,
+      "p50_ms": 687.843293,
+      "p95_ms": 688.2434296499999,
+      "peak_engine_RSS_MiB": 2001.234375,
+      "before": {
+        "temp_mC": "56750",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      },
+      "after": {
+        "temp_mC": "58400",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      }
+    },
+    {
+      "dataset": "KIT",
+      "threads": 4,
+      "head": "fixed",
+      "n": 32,
+      "p50_ms": 370.3792355,
+      "p95_ms": 371.72189915,
+      "peak_engine_RSS_MiB": 2001.28125,
+      "before": {
+        "temp_mC": "60050",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      },
+      "after": {
+        "temp_mC": "64450",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      }
+    },
+    {
+      "dataset": "KIT",
+      "threads": 4,
+      "head": "calibrated",
+      "n": 32,
+      "p50_ms": 368.149281,
+      "p95_ms": 369.5136834,
+      "peak_engine_RSS_MiB": 2001.28125,
+      "before": {
+        "temp_mC": "60600",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      },
+      "after": {
+        "temp_mC": "65550",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      }
+    },
+    {
+      "dataset": "XJTU",
+      "threads": 4,
+      "head": "fixed",
+      "n": 32,
+      "p50_ms": 368.433365,
+      "p95_ms": 369.61497235,
+      "peak_engine_RSS_MiB": 2005.21875,
+      "before": {
+        "temp_mC": "60600",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      },
+      "after": {
+        "temp_mC": "65550",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      }
+    },
+    {
+      "dataset": "XJTU",
+      "threads": 4,
+      "head": "calibrated",
+      "n": 32,
+      "p50_ms": 370.5492445,
+      "p95_ms": 371.85934215,
+      "peak_engine_RSS_MiB": 2005.28125,
+      "before": {
+        "temp_mC": "60600",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      },
+      "after": {
+        "temp_mC": "65550",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      }
+    },
+    {
+      "dataset": "XJTU",
+      "threads": 1,
+      "head": "fixed",
+      "n": 32,
+      "p50_ms": 687.2824875,
+      "p95_ms": 687.7894639,
+      "peak_engine_RSS_MiB": 2005.21875,
+      "before": {
+        "temp_mC": "57850",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      },
+      "after": {
+        "temp_mC": "58400",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      }
+    },
+    {
+      "dataset": "XJTU",
+      "threads": 1,
+      "head": "calibrated",
+      "n": 32,
+      "p50_ms": 687.6864840000001,
+      "p95_ms": 688.19610885,
+      "peak_engine_RSS_MiB": 2005.21875,
+      "before": {
+        "temp_mC": "57850",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      },
+      "after": {
+        "temp_mC": "60050",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      }
+    }
+  ],
+  "energy": [
+    {
+      "dataset": "KIT",
+      "threads": 1,
+      "head": "fixed",
+      "available": true,
+      "scope": "pmic_paired_rails",
+      "sensor": "vcgencmd pmic_read_adc",
+      "channels": [
+        "0V8_AON",
+        "0V8_SW",
+        "1V1_SYS",
+        "1V8_SYS",
+        "3V3_ADC",
+        "3V3_DAC",
+        "3V3_SYS",
+        "3V7_WL_SW",
+        "DDR_VDD2",
+        "DDR_VDDQ",
+        "HDMI",
+        "VDD_CORE"
+      ],
+      "samples": 95,
+      "read_errors": 0,
+      "requests": 8,
+      "monotonic_bounds_s": [
+        22292.209067701,
+        22298.209135339,
+        22303.798804779,
+        22309.798873657
+      ],
+      "energy_definition": "integral of measured power over block / completed capacity estimates",
+      "gross_J_per_estimate": 2.9575088393730433,
+      "idle_W": 2.3060734025235883,
+      "above_idle_J_per_estimate": 1.3462353363127209,
+      "seconds": 5.589669439999852,
+      "gross_J": 23.660070714984347,
+      "above_idle_J": 10.769882690501767
+    },
+    {
+      "dataset": "KIT",
+      "threads": 1,
+      "head": "calibrated",
+      "available": true,
+      "scope": "pmic_paired_rails",
+      "sensor": "vcgencmd pmic_read_adc",
+      "channels": [
+        "0V8_AON",
+        "0V8_SW",
+        "1V1_SYS",
+        "1V8_SYS",
+        "3V3_ADC",
+        "3V3_DAC",
+        "3V3_SYS",
+        "3V7_WL_SW",
+        "DDR_VDD2",
+        "DDR_VDDQ",
+        "HDMI",
+        "VDD_CORE"
+      ],
+      "samples": 95,
+      "read_errors": 0,
+      "requests": 8,
+      "monotonic_bounds_s": [
+        22339.936474463,
+        22345.936543082,
+        22351.485050845,
+        22357.485109926
+      ],
+      "energy_definition": "integral of measured power over block / completed capacity estimates",
+      "gross_J_per_estimate": 2.9442221815561243,
+      "idle_W": 2.503298692293665,
+      "above_idle_J_per_estimate": 1.2080256531437028,
+      "seconds": 5.548507763000089,
+      "gross_J": 23.553777452448994,
+      "above_idle_J": 9.664205225149622
+    },
+    {
+      "dataset": "KIT",
+      "threads": 4,
+      "head": "fixed",
+      "available": true,
+      "scope": "pmic_paired_rails",
+      "sensor": "vcgencmd pmic_read_adc",
+      "channels": [
+        "0V8_AON",
+        "0V8_SW",
+        "1V1_SYS",
+        "1V8_SYS",
+        "3V3_ADC",
+        "3V3_DAC",
+        "3V3_SYS",
+        "3V7_WL_SW",
+        "DDR_VDD2",
+        "DDR_VDDQ",
+        "HDMI",
+        "VDD_CORE"
+      ],
+      "samples": 82,
+      "read_errors": 0,
+      "requests": 8,
+      "monotonic_bounds_s": [
+        22376.713193965,
+        22382.71325686,
+        22385.687817969,
+        22391.687880235
+      ],
+      "energy_definition": "integral of measured power over block / completed capacity estimates",
+      "gross_J_per_estimate": 2.6695150415051447,
+      "idle_W": 2.4042277706032387,
+      "above_idle_J_per_estimate": 1.775574738553312,
+      "seconds": 2.9745611090002058,
+      "gross_J": 21.356120332041158,
+      "above_idle_J": 14.204597908426496
+    },
+    {
+      "dataset": "KIT",
+      "threads": 4,
+      "head": "calibrated",
+      "available": true,
+      "scope": "pmic_paired_rails",
+      "sensor": "vcgencmd pmic_read_adc",
+      "channels": [
+        "0V8_AON",
+        "0V8_SW",
+        "1V1_SYS",
+        "1V8_SYS",
+        "3V3_ADC",
+        "3V3_DAC",
+        "3V3_SYS",
+        "3V7_WL_SW",
+        "DDR_VDD2",
+        "DDR_VDDQ",
+        "HDMI",
+        "VDD_CORE"
+      ],
+      "samples": 82,
+      "read_errors": 0,
+      "requests": 8,
+      "monotonic_bounds_s": [
+        22410.97215945,
+        22416.972221956,
+        22419.93806236,
+        22425.938127588
+      ],
+      "energy_definition": "integral of measured power over block / completed capacity estimates",
+      "gross_J_per_estimate": 2.6061588162289846,
+      "idle_W": 2.4635309372899004,
+      "above_idle_J_per_estimate": 1.6928538674385907,
+      "seconds": 2.9658404040019377,
+      "gross_J": 20.849270529831877,
+      "above_idle_J": 13.542830939508725
+    },
+    {
+      "dataset": "XJTU",
+      "threads": 4,
+      "head": "fixed",
+      "available": true,
+      "scope": "pmic_paired_rails",
+      "sensor": "vcgencmd pmic_read_adc",
+      "channels": [
+        "0V8_AON",
+        "0V8_SW",
+        "1V1_SYS",
+        "1V8_SYS",
+        "3V3_ADC",
+        "3V3_DAC",
+        "3V3_SYS",
+        "3V7_WL_SW",
+        "DDR_VDD2",
+        "DDR_VDDQ",
+        "HDMI",
+        "VDD_CORE"
+      ],
+      "samples": 82,
+      "read_errors": 0,
+      "requests": 8,
+      "monotonic_bounds_s": [
+        22445.021292222,
+        22451.021354413,
+        22453.989122927,
+        22459.989190562
+      ],
+      "energy_definition": "integral of measured power over block / completed capacity estimates",
+      "gross_J_per_estimate": 2.61956726770073,
+      "idle_W": 2.313339069743383,
+      "above_idle_J_per_estimate": 1.761385411026528,
+      "seconds": 2.9677685140013637,
+      "gross_J": 20.95653814160584,
+      "above_idle_J": 14.091083288212223
+    },
+    {
+      "dataset": "XJTU",
+      "threads": 4,
+      "head": "calibrated",
+      "available": true,
+      "scope": "pmic_paired_rails",
+      "sensor": "vcgencmd pmic_read_adc",
+      "channels": [
+        "0V8_AON",
+        "0V8_SW",
+        "1V1_SYS",
+        "1V8_SYS",
+        "3V3_ADC",
+        "3V3_DAC",
+        "3V3_SYS",
+        "3V7_WL_SW",
+        "DDR_VDD2",
+        "DDR_VDDQ",
+        "HDMI",
+        "VDD_CORE"
+      ],
+      "samples": 82,
+      "read_errors": 0,
+      "requests": 8,
+      "monotonic_bounds_s": [
+        22479.371404296,
+        22485.371466097,
+        22488.356869245,
+        22494.356929361
+      ],
+      "energy_definition": "integral of measured power over block / completed capacity estimates",
+      "gross_J_per_estimate": 2.4751060628112853,
+      "idle_W": 2.335792325915792,
+      "above_idle_J_per_estimate": 1.6034458424536648,
+      "seconds": 2.9854031479990226,
+      "gross_J": 19.800848502490282,
+      "above_idle_J": 12.827566739629319
+    },
+    {
+      "dataset": "XJTU",
+      "threads": 1,
+      "head": "fixed",
+      "available": true,
+      "scope": "pmic_paired_rails",
+      "sensor": "vcgencmd pmic_read_adc",
+      "channels": [
+        "0V8_AON",
+        "0V8_SW",
+        "1V1_SYS",
+        "1V8_SYS",
+        "3V3_ADC",
+        "3V3_DAC",
+        "3V3_SYS",
+        "3V7_WL_SW",
+        "DDR_VDD2",
+        "DDR_VDDQ",
+        "HDMI",
+        "VDD_CORE"
+      ],
+      "samples": 95,
+      "read_errors": 0,
+      "requests": 8,
+      "monotonic_bounds_s": [
+        22524.365339238,
+        22530.365405261,
+        22535.904563358,
+        22541.904629464
+      ],
+      "energy_definition": "integral of measured power over block / completed capacity estimates",
+      "gross_J_per_estimate": 3.0856222451811055,
+      "idle_W": 2.325959679451896,
+      "above_idle_J_per_estimate": 1.4751399462149544,
+      "seconds": 5.539158096999017,
+      "gross_J": 24.684977961448844,
+      "above_idle_J": 11.801119569719635
+    },
+    {
+      "dataset": "XJTU",
+      "threads": 1,
+      "head": "calibrated",
+      "available": true,
+      "scope": "pmic_paired_rails",
+      "sensor": "vcgencmd pmic_read_adc",
+      "channels": [
+        "0V8_AON",
+        "0V8_SW",
+        "1V1_SYS",
+        "1V8_SYS",
+        "3V3_ADC",
+        "3V3_DAC",
+        "3V3_SYS",
+        "3V7_WL_SW",
+        "DDR_VDD2",
+        "DDR_VDDQ",
+        "HDMI",
+        "VDD_CORE"
+      ],
+      "samples": 95,
+      "read_errors": 0,
+      "requests": 8,
+      "monotonic_bounds_s": [
+        22571.95770853,
+        22577.957774845,
+        22583.505131683,
+        22589.505191278
+      ],
+      "energy_definition": "integral of measured power over block / completed capacity estimates",
+      "gross_J_per_estimate": 3.0887457735171893,
+      "idle_W": 2.3484782680246243,
+      "above_idle_J_per_estimate": 1.4602649011395108,
+      "seconds": 5.547356838000269,
+      "gross_J": 24.709966188137514,
+      "above_idle_J": 11.682119209116086
+    }
+  ],
+  "preflight": [
+    {
+      "dataset": "KIT",
+      "record": "P065_3_S04_C02/eoc-1313",
+      "delta_pp": [
+        1.8379109611998956e-05,
+        5.949598723686833e-05,
+        5.7027415412136406e-05,
+        0.00018032074275975418
+      ],
+      "outputs": [
+        0.7247679991555891,
+        0.8909686531115835,
+        0.7215166517087064,
+        0.8805664201833984
+      ],
+      "elapsed_s": 0.6925182860031782
+    },
+    {
+      "dataset": "KIT",
+      "record": "P071_3_S13_C03/eoc-715",
+      "delta_pp": [
+        -0.0001461921094014773,
+        -0.00022036993954088757,
+        -0.00029996999445502937,
+        -0.00045228436549304973
+      ],
+      "outputs": [
+        0.3849607449866197,
+        0.9271077750730724,
+        0.38503456195646313,
+        0.927219059842005
+      ],
+      "elapsed_s": 0.6901735450010165
+    },
+    {
+      "dataset": "XJTU",
+      "record": "XJTU_B1_2C_battery-8/cycle000002/step02",
+      "delta_pp": [
+        2.0586750437701085e-05,
+        5.3968075797161674e-05,
+        3.653261879676961e-05,
+        9.569711342249931e-05
+      ],
+      "outputs": [
+        0.6421317182804336,
+        0.938150667495295,
+        0.641995354633556,
+        0.9377933267512678
+      ],
+      "elapsed_s": 0.6921907669966458
+    },
+    {
+      "dataset": "XJTU",
+      "record": "XJTU_B3_R2.5_battery-8/cycle000176/step02",
+      "delta_pp": [
+        1.0842253461706974e-05,
+        2.0547170720419672e-05,
+        3.585471289868636e-05,
+        6.884765425541062e-05
+      ],
+      "outputs": [
+        0.4869647991850018,
+        0.9722539804991056,
+        0.490326744498534,
+        0.9786672358112486
+      ],
+      "elapsed_s": 0.6897329879975587
+    }
+  ],
+  "board": {
+    "board": "Raspberry Pi 5 Model B Rev 1.1",
+    "host": "pi5-01",
+    "machine": "aarch64",
+    "kernel": "6.6.51+rpt-rpi-2712",
+    "boot_id": "boot-session-01",
+    "os_release": "PRETTY_NAME=\"Debian GNU/Linux 12 (bookworm)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"",
+    "affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "clock": "CLOCK_MONOTONIC",
+    "time_utc": "2026-12-01T21:28:16Z"
+  },
+  "arithmetic": "Q8_0 stored values and original FP16 scales unpacked to FP32 before export. XNNPACK FP32 blocks, FP16-rounded numeric embeddings, original C++ readout coefficients with FP64 final sum.",
+  "scope": "Warm 215 float32 input through binary IPC and SoC/SoH output; three projections together, 28 resident programs. VmHWM of worker process. Input acquisition, 300s prefix, feature preparation, model loading excluded.",
+  "packages": {
+    "torch": "2.15.0+cpu",
+    "executorch": "1.6.0"
+  },
+  "threads": "PyTorch and XNNPACK pools explicitly set and checked against CPU affinity."
+}

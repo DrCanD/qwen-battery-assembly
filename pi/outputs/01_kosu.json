@@ -1,0 +1,35 @@
+{
+  "board": {
+    "board": "Raspberry Pi 5 Model B Rev 1.1",
+    "host": "pi5-01",
+    "machine": "aarch64",
+    "kernel": "6.6.51+rpt-rpi-2712",
+    "boot_id": "boot-session-01",
+    "os_release": "PRETTY_NAME=\"Debian GNU/Linux 12 (bookworm)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"",
+    "affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "clock": "CLOCK_MONOTONIC",
+    "time_utc": "2026-12-01T21:09:09Z"
+  },
+  "elapsed_s": 67.31079427399891,
+  "input_sha256": "b7594eeb545620545ba2f2054de01509e372b83ef9f5ccb1f044e8bc1e555ca2",
+  "references_verified": 43,
+  "physical_inferences": 86,
+  "model": "runtime-92ulr3hz",
+  "model_sha256": "302d667e892b66fba517ae32c83ba7fae584dc7b0decf193883ef3aeda0205a0",
+  "head_sha256": "150f7b628876f24ba1fc68c4710f075499428e3b2181fa8257e83a316e54048d",
+  "binary_sha256": "b20c714e29268d7dac6ebcf1b6fafe8139b3fa1c6f28b54a02df858c9510961c",
+  "same_pair_predictions": true,
+  "runtime_abi": {
+    "system_glibc": "2.36",
+    "runtime": "private",
+    "private_glibc": "2.39",
+    "package_sha256": "76547cb8a4d7f057e23dcade45a17fc0f3d5c2fa0d3ff125bca56f7c4ecd7a07",
+    "folder": "<run-root>/app-glibc/package/usr/aarch64-linux-gnu/lib"
+  },
+  "threads": 1
+}

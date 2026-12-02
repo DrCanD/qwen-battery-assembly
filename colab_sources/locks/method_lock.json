@@ -1,0 +1,20 @@
+{
+  "llama_mode": "pool",
+  "gguf": "302d667e892b66fba517ae32c83ba7fae584dc7b0decf193883ef3aeda0205a0",
+  "exe": "e8a84ab651dee4de49f820bf9d7f22005875f1aceb9461611639877bea9d864f",
+  "source": "fa4d2411e6a5c569b4d06bef97ed7ec5bbe446974ba782c8cefb6b2a4339c90d",
+  "heads": {
+    "KIT": "150f7b628876f24ba1fc68c4710f075499428e3b2181fa8257e83a316e54048d",
+    "XJTU": "5fffea0cd2003b4b3372d23b2ddbd9fd5fe93eaa2adde7bc8c913f9bbb3b7651"
+  },
+  "predefined": "prefer embedding-only pooling with all unpooled final vectors; otherwise standard embedding API; minimum cosine >0.85 on dev, no target refit",
+  "available_modes": {
+    "pool": true,
+    "stock": true
+  },
+  "panel": "all locked XJTU and KIT records; equal weight to physical cells; 1.0 pp threshold on SoC and SoH MAE",
+  "thread1": 0,
+  "nthread2": 2,
+  "ci": "paired physical-cell bootstrap, 10000, seed 20261130; descriptive",
+  "test_repeats": "frozen NASM per-record predictions are checked by fresh device runs"
+}

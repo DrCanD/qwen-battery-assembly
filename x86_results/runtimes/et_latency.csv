@@ -1,0 +1,3 @@
+physical_budget,n,p50_ms,p95_ms,peak_MiB,correctness_replay_max_pp,dataset
+"one logical CPU, one physical record, three internal projection sequences grouped; 28 resident ET programs",32,538.9681595,754.1380231999999,1991.1953125,5.551115123125783e-15,KIT
+"one logical CPU, one physical record, three internal projection sequences grouped; 28 resident ET programs",32,535.8450290000001,752.2262578499999,1995.9375,1.1102230246251565e-14,XJTU

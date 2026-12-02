@@ -1,0 +1,47 @@
+{
+  "locked_at_utc": "2026-12-01 21:12:33 UTC",
+  "dataset": "Oxford Battery Degradation Dataset 1, Kokam SLPB533459H4, 0.740 Ah, eight cells. Characterisation C1ch and C1dc at 1C. Prior XJTU/KIT Qwen transfer papers and local run folder do not use Oxford.",
+  "source": "https://doi.org/10.5287/bodleian:KO2kdmYGg",
+  "calibration_cells": [
+    "Cell1",
+    "Cell2",
+    "Cell3",
+    "Cell4"
+  ],
+  "test_cells": [
+    "Cell5",
+    "Cell6",
+    "Cell7",
+    "Cell8"
+  ],
+  "target_capacity_budgets": [
+    0,
+    2,
+    4,
+    8,
+    16
+  ],
+  "nested_support_record_order": [
+    "Cell1/cyc0000",
+    "Cell2/cyc0000",
+    "Cell3/cyc0000",
+    "Cell4/cyc0000",
+    "Cell1/cyc1000",
+    "Cell2/cyc1000",
+    "Cell3/cyc1000",
+    "Cell4/cyc1000",
+    "Cell1/cyc2000",
+    "Cell2/cyc2000",
+    "Cell3/cyc2000",
+    "Cell4/cyc2000",
+    "Cell1/cyc3000",
+    "Cell2/cyc3000",
+    "Cell3/cyc3000",
+    "Cell4/cyc3000"
+  ],
+  "test": "All distinct C1 discharge characterisations of the four test cells with a paired prior C1 charge. Exclude missing/invalid waveforms, nonpositive delivered capacity, prefix shorter than 300 s, incomplete voltage range or exact duplicate within-cell paired curves; record all reasons without replacing test records. Capacity labels never used for eligibility except physical validity.",
+  "models": "Freeze KIT llama.cpp Q8 NASM head and KIT wide_partial_ridge0.01 partial charge baseline. Same source protocol and target telemetry. Scale current and partial Ah by 3/0.740 to preserve source nominal C-rate units for both. Voltages, times and temperatures in original units. Source calibration reused without refitting. Estimate target Ah as predicted capacity fraction times 0.740 Ah.",
+  "target_adaptation": "Same additive residual correction for both models: mean(y_measured/Qnom - frozen capacity fraction) using exactly the first B named support records. B=0 gives zero offset. No use of any full test capacities or complete integrals as inputs. Derive prefix current from backward differences of measured charge at positive dt only. Use physical 0.740 A nominal current for initial sample when needed. No target fitting of relative rankings, thresholds or hyperparameters.",
+  "metrics": "Per-cell MAE in percentage points. SoH = measured discharge capacity /0.740. SoC = 1 - delivered Ah / measured complete discharge capacity, tested from 300s to actual endpoint; timed average of absolute bounded SoC error per record, equal record weights in each cell, equal test-cell weights. Also keep per-record capacity predictions, label IDs, coverage and errors. Smaller paired difference favors model named first.",
+  "scope": "Previously unused in this Qwen XJTU/KIT study; the experiment evaluates adaptation under these predeclared budgets. Output clipping uses the source range for capacity divisor."
+}

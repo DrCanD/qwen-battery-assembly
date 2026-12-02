@@ -1,0 +1,281 @@
+{
+  "board": {
+    "board": "Raspberry Pi 5 Model B Rev 1.1",
+    "host": "pi5-01",
+    "machine": "aarch64",
+    "kernel": "6.6.51+rpt-rpi-2712",
+    "boot_id": "boot-session-01",
+    "os_release": "PRETTY_NAME=\"Debian GNU/Linux 12 (bookworm)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"12\"\nVERSION=\"12 (bookworm)\"\nVERSION_CODENAME=bookworm\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"",
+    "affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "clock": "CLOCK_MONOTONIC",
+    "time_utc": "2026-12-01T21:14:51Z"
+  },
+  "latency": [
+    {
+      "dataset": "KIT",
+      "threads": 1,
+      "n": 32,
+      "p50_ms": 0.039972499999999994,
+      "p95_ms": 0.051303299999999996,
+      "peak_engine_RSS_MiB": 24.0,
+      "before": {
+        "temp_mC": "49050",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      },
+      "after": {
+        "temp_mC": "49050",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      }
+    },
+    {
+      "dataset": "KIT",
+      "threads": 4,
+      "n": 32,
+      "p50_ms": 0.07550950000000001,
+      "p95_ms": 0.0858348,
+      "peak_engine_RSS_MiB": 24.0,
+      "before": {
+        "temp_mC": "50150",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      },
+      "after": {
+        "temp_mC": "49050",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      }
+    },
+    {
+      "dataset": "XJTU",
+      "threads": 4,
+      "n": 32,
+      "p50_ms": 0.2129815,
+      "p95_ms": 0.24893244999999997,
+      "peak_engine_RSS_MiB": 26.5,
+      "before": {
+        "temp_mC": "50150",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      },
+      "after": {
+        "temp_mC": "49600",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      }
+    },
+    {
+      "dataset": "XJTU",
+      "threads": 1,
+      "n": 32,
+      "p50_ms": 0.162889,
+      "p95_ms": 0.25586739999999997,
+      "peak_engine_RSS_MiB": 26.0,
+      "before": {
+        "temp_mC": "51250",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      },
+      "after": {
+        "temp_mC": "52350",
+        "cpu0_kHz": "2400000",
+        "governor": "ondemand",
+        "throttled": "throttled=0x0"
+      }
+    }
+  ],
+  "energy": [
+    {
+      "dataset": "KIT",
+      "threads": 1,
+      "available": true,
+      "scope": "pmic_paired_rails",
+      "sensor": "vcgencmd pmic_read_adc",
+      "channels": [
+        "0V8_AON",
+        "0V8_SW",
+        "1V1_SYS",
+        "1V8_SYS",
+        "3V3_ADC",
+        "3V3_DAC",
+        "3V3_SYS",
+        "3V7_WL_SW",
+        "DDR_VDD2",
+        "DDR_VDDQ",
+        "HDMI",
+        "VDD_CORE"
+      ],
+      "samples": 217,
+      "read_errors": 0,
+      "requests": 762116,
+      "monotonic_bounds_s": [
+        20300.36265244,
+        20306.362722315,
+        20336.362732814,
+        20342.362794899
+      ],
+      "energy_definition": "integral of measured power over block / completed capacity estimates",
+      "gross_J_per_estimate": 0.00013488268634488174,
+      "idle_W": 2.2347599220089003,
+      "above_idle_J_per_estimate": 4.691337311302432e-05,
+      "seconds": 30.000010498999472,
+      "gross_J": 102.7962533864159,
+      "above_idle_J": 35.75343226340564
+    },
+    {
+      "dataset": "KIT",
+      "threads": 4,
+      "available": true,
+      "scope": "pmic_paired_rails",
+      "sensor": "vcgencmd pmic_read_adc",
+      "channels": [
+        "0V8_AON",
+        "0V8_SW",
+        "1V1_SYS",
+        "1V8_SYS",
+        "3V3_ADC",
+        "3V3_DAC",
+        "3V3_SYS",
+        "3V7_WL_SW",
+        "DDR_VDD2",
+        "DDR_VDDQ",
+        "HDMI",
+        "VDD_CORE"
+      ],
+      "samples": 217,
+      "read_errors": 0,
+      "requests": 753556,
+      "monotonic_bounds_s": [
+        20343.987721038,
+        20349.987789857,
+        20379.987806401,
+        20385.987868266
+      ],
+      "energy_definition": "integral of measured power over block / completed capacity estimates",
+      "gross_J_per_estimate": 0.00013572440681897,
+      "idle_W": 2.2888052227795552,
+      "above_idle_J_per_estimate": 4.460417879427178e-05,
+      "seconds": 30.000016543999664,
+      "gross_J": 102.27594110487576,
+      "above_idle_J": 33.61174655549627
+    },
+    {
+      "dataset": "XJTU",
+      "threads": 4,
+      "available": true,
+      "scope": "pmic_paired_rails",
+      "sensor": "vcgencmd pmic_read_adc",
+      "channels": [
+        "0V8_AON",
+        "0V8_SW",
+        "1V1_SYS",
+        "1V8_SYS",
+        "3V3_ADC",
+        "3V3_DAC",
+        "3V3_SYS",
+        "3V7_WL_SW",
+        "DDR_VDD2",
+        "DDR_VDDQ",
+        "HDMI",
+        "VDD_CORE"
+      ],
+      "samples": 217,
+      "read_errors": 0,
+      "requests": 182046,
+      "monotonic_bounds_s": [
+        20387.627146714,
+        20393.627213481,
+        20423.627245214,
+        20429.627315788
+      ],
+      "energy_definition": "integral of measured power over block / completed capacity estimates",
+      "gross_J_per_estimate": 0.000675681447386836,
+      "idle_W": 2.38106327897549,
+      "above_idle_J_per_estimate": 0.00028329724818691406,
+      "seconds": 30.00003173300138,
+      "gross_J": 123.00510477098395,
+      "above_idle_J": 51.57313084343496
+    },
+    {
+      "dataset": "XJTU",
+      "threads": 1,
+      "available": true,
+      "scope": "pmic_paired_rails",
+      "sensor": "vcgencmd pmic_read_adc",
+      "channels": [
+        "0V8_AON",
+        "0V8_SW",
+        "1V1_SYS",
+        "1V8_SYS",
+        "3V3_ADC",
+        "3V3_DAC",
+        "3V3_SYS",
+        "3V7_WL_SW",
+        "DDR_VDD2",
+        "DDR_VDDQ",
+        "HDMI",
+        "VDD_CORE"
+      ],
+      "samples": 217,
+      "read_errors": 0,
+      "requests": 177390,
+      "monotonic_bounds_s": [
+        20431.264135061,
+        20437.264198186,
+        20467.264292806,
+        20473.264361018
+      ],
+      "energy_definition": "integral of measured power over block / completed capacity estimates",
+      "gross_J_per_estimate": 0.0007396789959683885,
+      "idle_W": 2.407364914293859,
+      "above_idle_J_per_estimate": 0.00033254682835077846,
+      "seconds": 30.00009462000162,
+      "gross_J": 131.21165709483245,
+      "above_idle_J": 58.99048188114459
+    }
+  ],
+  "accuracy": {
+    "KIT": {
+      "n": 168,
+      "max_soc_abs_delta_pp": 2.220446049250313e-14,
+      "max_soh_abs_delta_pp": 2.220446049250313e-14,
+      "batch_max_abs_delta_pp": [
+        2.220446049250313e-14,
+        2.220446049250313e-14
+      ],
+      "single_mean_abs_delta_pp": [
+        2.8515807853240774e-15,
+        2.312964634635743e-15
+      ]
+    },
+    "XJTU": {
+      "n": 1473,
+      "max_soc_abs_delta_pp": 0.0034597044537102665,
+      "max_soh_abs_delta_pp": 0.0038736611328138437,
+      "batch_max_abs_delta_pp": [
+        0.001877377594257379,
+        0.0021349237060541704
+      ],
+      "single_mean_abs_delta_pp": [
+        0.0004358072251716694,
+        0.0007587554125295364
+      ]
+    }
+  },
+  "complete": true,
+  "scope": "Warm client: prepared original baseline float64 feature row and measured Ah, before pipe write through 16-byte SoC/SoH reply, includes original normalization. Worker process VmHWM, excludes client and sampler.",
+  "arithmetic": "KIT float64 Ridge; XJTU original float32 Nystroem RBF and Ridge, float64 pairwise distance accumulation before float32 transform. NumPy 2.1.3"
+}

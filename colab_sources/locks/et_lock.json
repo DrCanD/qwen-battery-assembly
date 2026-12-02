@@ -1,0 +1,25 @@
+{
+  "development": [
+    {
+      "dataset": "KIT",
+      "min_cos": 0.9620001912117004,
+      "mean_cos": 0.9954531192779541
+    },
+    {
+      "dataset": "XJTU",
+      "min_cos": 0.9623414278030396,
+      "mean_cos": 0.9953798651695251
+    }
+  ],
+  "blocks": 28,
+  "pte_bytes": 1762695552,
+  "weights": "same ASML int8 weights and their original block scales dequantized to float32 before export, floating-point activation and linear kernels",
+  "precision": "exported fp32; linked XNNPACK delegate",
+  "interface": "Python schedules 28 ExecuTorch programs. All transformer layers, intermediate residual and final normalization evaluated by ExecuTorch. Original compiled telemetry and readout adapters.",
+  "samples": "all 1641 held-out rows in primary native panel; same labelled development rows for separately calibrated ET head",
+  "versions": {
+    "executorch": "1.6.0",
+    "torch": "2.15.0+cpu"
+  },
+  "program_sha": "1ce278899292dfd585930f2396c701a79c2475f7397125e3a17c92bd054912bc"
+}

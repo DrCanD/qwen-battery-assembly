@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "baseline_run": "20261201T164955Z-44f2088f",
+  "test": {
+    "Wang2024": {
+      "pulse": [
+        "Wang_bat2",
+        5
+      ],
+      "drive": [
+        "Wang_bat6",
+        18
+      ]
+    },
+    "TU_Berlin": {
+      "dev": [
+        "NMC063",
+        "NMC068"
+      ],
+      "test": [
+        "NMC069",
+        20
+      ]
+    }
+  },
+  "datasets": [
+    "Wang2024_soc",
+    "TU_Berlin_soc"
+  ],
+  "method": "Frozen KIT Q8 llama.cpp NASM readout chosen before predictions (KIT WLTP source). Extract original causal features and missing flags. Transfer predicted dimensionless capacity fraction to target nameplate Ah. Source and target capacity are not interchangeable.",
+  "initial_states": "Verified source reference at start and minus 0.02. Same telemetry, timestamps, reference, model and nameplate. No feedback or reset. Run identical feature payload twice, use distinct tracking initial conditions.",
+  "capacity_rule": "At t<300 s, use nameplate for both. At t>=300 s apply Qwen capacity to integrated net discharge since the verified start (charge positive reversals preserved). Coulomb baseline uses target nameplate at all times. Features at 300s use only observations at or before 300s. Wang preceding charge and rest; TU missing charge marked explicitly.",
+  "output": "Report bounded [0,1] state and unclipped diagnostics. MAE, RMSE, signed bias with trapezoid time weights over adjacent valid-label pairs on full record and first/last 10% of elapsed time. Signed endpoint only when reference valid, plus last valid endpoint diagnostic, endpoint paired output differences both before and after clipping. Report duration coverage, macro average by record within cell and equal physical cells. Report Wang enhanced pulse and driving separately.",
+  "integral": "trapezoid of measured positive-discharge A, dt seconds /3600. Source labels only for verified start and scoring. No re-fitting. Never bridge invalid reference gaps in metrics.",
+  "date_utc": "2026-12-01 21:03:35 UTC"
+}

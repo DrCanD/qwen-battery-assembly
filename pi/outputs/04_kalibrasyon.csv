@@ -1,0 +1,11 @@
+budget,method,offset_ratio,support_records
+0,qwen,0.0,
+0,regression,0.0,
+2,qwen,0.16396076596664222,Cell1/cyc0000|Cell2/cyc0000
+2,regression,0.1307773027703078,Cell1/cyc0000|Cell2/cyc0000
+4,qwen,0.16245059809971735,Cell1/cyc0000|Cell2/cyc0000|Cell3/cyc0000|Cell4/cyc0000
+4,regression,0.1302898870759997,Cell1/cyc0000|Cell2/cyc0000|Cell3/cyc0000|Cell4/cyc0000
+8,qwen,0.1426714566232341,Cell1/cyc0000|Cell2/cyc0000|Cell3/cyc0000|Cell4/cyc0000|Cell1/cyc1000|Cell2/cyc1000|Cell3/cyc1000|Cell4/cyc1000
+8,regression,0.11274385089823286,Cell1/cyc0000|Cell2/cyc0000|Cell3/cyc0000|Cell4/cyc0000|Cell1/cyc1000|Cell2/cyc1000|Cell3/cyc1000|Cell4/cyc1000
+16,qwen,0.10695125320764087,Cell1/cyc0000|Cell2/cyc0000|Cell3/cyc0000|Cell4/cyc0000|Cell1/cyc1000|Cell2/cyc1000|Cell3/cyc1000|Cell4/cyc1000|Cell1/cyc2000|Cell2/cyc2000|Cell3/cyc2000|Cell4/cyc2000|Cell1/cyc3000|Cell2/cyc3000|Cell3/cyc3000|Cell4/cyc3000
+16,regression,0.08017817462161833,Cell1/cyc0000|Cell2/cyc0000|Cell3/cyc0000|Cell4/cyc0000|Cell1/cyc1000|Cell2/cyc1000|Cell3/cyc1000|Cell4/cyc1000|Cell1/cyc2000|Cell2/cyc2000|Cell3/cyc2000|Cell4/cyc2000|Cell1/cyc3000|Cell2/cyc3000|Cell3/cyc3000|Cell4/cyc3000

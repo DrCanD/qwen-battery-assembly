@@ -1,0 +1,16 @@
+{
+  "commit": "677cd6c893ae884842c21d3776f44d4b0663148d",
+  "elf_sha256": "a2c113d969cb2906a6772cfca49b2e2fbc865a251195110763545732b6dba43e",
+  "weights": "14dc92c18dfd4182be6627558f716b9e7c5ebf9bc657b0ff700304e5a6502796",
+  "project": "811c25051df2107aff0714a41ade5bc62f8b4eb30cfb45b93aeddee08d6b351a",
+  "input_scaling": "763eea3ee363426d0f3a79ba42cbb0d1f2de2c0d77366ef26e74600a01d01746",
+  "threads": 1,
+  "development_cosine_min": 0.9985176920890808,
+  "development_cosine_median": 0.9991008043289185,
+  "frozen_targets": {
+    "XJTU": "qwen_kernel",
+    "KIT": "Q25_wide_partial_ridge0.01"
+  },
+  "metric": "physical cell macro MAE, percentage points; strict 1 pp both; equivalence delta margin = +/-0.1 pp",
+  "test": "previously evaluated named physical-cell panel, retrospective replay; no refit"
+}
