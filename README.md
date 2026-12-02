@@ -4,6 +4,9 @@ This repository accompanies *A Small Language Model in x86-64 Assembly for Batte
 
 The estimator reads voltage, current and temperature measurements from the preceding charge and the first five minutes of discharge. Qwen3-0.6B uses these measurements to estimate usable capacity. That estimate gives the state of health (SoH). The state of charge (SoC) is updated from the starting charge and the measured current, so subsequent updates can reuse the same capacity. The assembly program ran on x86-64. On the physical Raspberry Pi 5, the same workload was evaluated with ARM64 llama.cpp, ExecuTorch/XNNPACK and direct regression.
 
+[![DOI](https://zenodo.org/badge/github/1480504857.svg)](https://doi.org/10.5281/zenodo.24745215)
+
+
 ## Reproduce the reported numbers
 
 The quickest route is the [Colab notebook](https://colab.research.google.com/github/DrCanD/qwen-battery-assembly/blob/main/Battery_Replay.ipynb). Select a CPU runtime and run all cells. For a local run, clone this repository and run the following commands in a Python 3.11 environment.
